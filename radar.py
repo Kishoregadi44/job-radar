@@ -13,6 +13,7 @@ import logging
 import os
 from pathlib import Path
 import re
+import time
 from typing import Iterable
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
@@ -41,20 +42,24 @@ DEFAULT_HEADERS = {
 HIMALAYAS_URL = "https://himalayas.app/jobs/api?limit=50"
 REMOTIVE_URL = "https://remotive.com/api/remote-jobs?limit=50"
 ARBEITNOW_URL = "https://www.arbeitnow.com/api/job-board-api"
-LINKEDIN_URL = (
-    "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
-    "?keywords=AI+intern&location=India&f_TPR=r3600&sortBy=DD&start=0"
-)
+LINKEDIN_URLS = [
+    "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=(AI+OR+ML+OR+GenAI+OR+LLM)+intern&location=India&f_TPR=r86400&sortBy=DD&start=0",
+    "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=(Data+Science+OR+Data+Analytics+OR+Python)+intern&location=India&f_TPR=r86400&sortBy=DD&start=0",
+    "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software+Engineer+intern&location=India&f_TPR=r86400&sortBy=DD&start=0",
+]
 
 AI_ML_PATTERN = re.compile(
     r"\b("
-    r"ai|artificial intelligence|ml|machine learning|genai|gen ai|llm|"
-    r"data science|deep learning|nlp|computer vision"
+    r"ai|artificial intelligence|applied ai|ai research|ai researcher|"
+    r"ml|machine learning|deep learning|nlp|computer vision|"
+    r"genai|gen ai|generative ai|llm|agent|ai tools|prompt|"
+    r"data science|data scientist|data analytics|data analyst|data engineer|"
+    r"software|software engineer|sde|full[- ]?stack|backend|frontend|web developer|python"
     r")\b",
     re.IGNORECASE,
 )
 INTERN_PATTERN = re.compile(
-    r"\b(intern|internship|trainee|apprentice)\b",
+    r"\b(intern|internship|trainee|apprentice|fresher|graduate|entry[- ]?level|junior)\b",
     re.IGNORECASE,
 )
 SENIOR_EXCLUDE_PATTERN = re.compile(
@@ -62,11 +67,24 @@ SENIOR_EXCLUDE_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
+INDIA_LOCATION_PATTERN = re.compile(
+    r"\b("
+    r"india|"
+    r"bengaluru|bangalore|hyderabad|mumbai|delhi|ncr|noida|gurgaon|gurugram|"
+    r"pune|chennai|kolkata|ahmedabad|jaipur|kochi|chandigarh|"
+    r"visakhapatnam|vizag|vijayawada|andhra pradesh|telangana|karnataka|"
+    r"maharashtra|tamil nadu|kerala|gujarat|indore|coimbatore|bhubaneswar"
+    r")\b",
+    re.IGNORECASE,
+)
 ALLOWED_LOCATION_PATTERN = re.compile(
     r"\b("
     r"india|apac|asia[- ]pacific|worldwide|anywhere|global|international|"
+    r"work from home|wfh|remote|"
     r"bengaluru|bangalore|hyderabad|mumbai|delhi|ncr|noida|gurgaon|gurugram|"
-    r"pune|chennai|kolkata|ahmedabad|jaipur|kochi|chandigarh"
+    r"pune|chennai|kolkata|ahmedabad|jaipur|kochi|chandigarh|"
+    r"visakhapatnam|vizag|vijayawada|andhra pradesh|telangana|karnataka|"
+    r"maharashtra|tamil nadu|kerala|gujarat|indore|coimbatore|bhubaneswar"
     r")\b",
     re.IGNORECASE,
 )
@@ -162,18 +180,18 @@ def normalize_url(url: str) -> str:
 
 
 def is_allowed_location(location: str) -> bool:
-    """Allow India, Remote, Worldwide, and APAC; exclude strictly US-only locations."""
+    """Allow India, Remote/WFH, Worldwide, and APAC; exclude US-only locations."""
     text = location.strip()
     if not text:
         return False
 
-    if ALLOWED_LOCATION_PATTERN.search(text):
+    if INDIA_LOCATION_PATTERN.search(text):
         return True
 
     if US_ONLY_PATTERN.search(text):
         return False
 
-    return bool(REMOTE_PATTERN.search(text))
+    return bool(ALLOWED_LOCATION_PATTERN.search(text))
 
 
 def matches_job(job: Job) -> bool:
@@ -355,24 +373,35 @@ def parse_linkedin_html(markup: str) -> list[Job]:
 
 
 def fetch_linkedin(session: requests.Session) -> list[Job]:
-    """Fetch recent AI intern listings from LinkedIn's public guest endpoint."""
-    try:
-        response = session.get(LINKEDIN_URL, timeout=REQUEST_TIMEOUT)
-        if response.status_code == 429:
-            logger.warning("LinkedIn returned HTTP 429 (rate limited); skipping.")
-            return []
-        if response.status_code != 200:
-            logger.warning(
-                "LinkedIn returned HTTP %d; skipping.", response.status_code
-            )
-            return []
+    """Fetch recent intern listings from LinkedIn's public guest endpoints."""
+    jobs: list[Job] = []
+    for index, url in enumerate(LINKEDIN_URLS):
+        if index > 0:
+            time.sleep(2)
+        try:
+            response = session.get(url, timeout=REQUEST_TIMEOUT)
+            if response.status_code == 429:
+                logger.warning(
+                    "LinkedIn query %d returned HTTP 429 (rate limited); skipping.",
+                    index + 1,
+                )
+                continue
+            if response.status_code != 200:
+                logger.warning(
+                    "LinkedIn query %d returned HTTP %d; skipping.",
+                    index + 1,
+                    response.status_code,
+                )
+                continue
 
-        jobs = parse_linkedin_html(response.text)
-        logger.info("LinkedIn: fetched %d jobs", len(jobs))
-        return jobs
-    except requests.RequestException as exc:
-        logger.warning("LinkedIn fetch failed: %s", exc)
-        return []
+            batch = parse_linkedin_html(response.text)
+            logger.info("LinkedIn query %d: fetched %d jobs", index + 1, len(batch))
+            jobs.extend(batch)
+        except requests.RequestException as exc:
+            logger.warning("LinkedIn query %d fetch failed: %s", index + 1, exc)
+
+    logger.info("LinkedIn: fetched %d total jobs", len(jobs))
+    return jobs
 
 
 def load_seen_jobs(path: Path = SEEN_JOBS_FILE) -> set[str]:
