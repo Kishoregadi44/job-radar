@@ -2,6 +2,7 @@ brick & bolt::intern - full stack development
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4504741306
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4504759226
 https://in.linkedin.com/jobs/view/ai-engineer-intern-at-forman-technology-4505560763
+https://in.linkedin.com/jobs/view/ai-ml-for-space-applications-%E2%80%93-research-internship-2027-at-macroedtech%E2%84%A2-4505014827
 https://in.linkedin.com/jobs/view/ai-prompt-engineering-intern-generative-ai-prompt-design-ai-tools-at-college-kaksha-4505514854
 https://in.linkedin.com/jobs/view/ai-prompt-engineering-intern-generative-ai-prompt-design-ai-tools-at-college-kaksha-4505550704
 https://in.linkedin.com/jobs/view/artificial-intelligence-ai-intern-at-fully-promoted-india-4505552310
@@ -35,6 +36,9 @@ https://in.linkedin.com/jobs/view/intern-full-stack-development-at-brick-bolt-45
 https://in.linkedin.com/jobs/view/java-software-engineer-intern-graduates-only-at-ideactra-4505556912
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505520499
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505537689
+https://in.linkedin.com/jobs/view/python-developer-intern-at-merit-match-4504794330
 https://in.linkedin.com/jobs/view/software-development-engineer-intern-at-mindtickle-4505555516
 https://in.linkedin.com/jobs/view/software-development-internship-at-vtag-software-4504743942
 https://in.linkedin.com/jobs/view/software-engineering-intern-ai-full-stack-%E2%80%93-remote-at-kovaan-4504753445
+macroedtech™::ai/ml for space applications – research internship 2027
+merit & match::python developer intern
