@@ -103,6 +103,14 @@ US_ONLY_PATTERN = re.compile(
 )
 REMOTE_PATTERN = re.compile(r"\bremote\b", re.IGNORECASE)
 
+BLOCKED_COMPANIES = {
+    "jobs4panindia",
+    "college kaksha",
+    "thinknovaa",
+    "xander continental",
+    "zetheta",
+}
+
 TRACKING_QUERY_PARAMS = {
     "ref",
     "refid",
@@ -179,6 +187,21 @@ def normalize_url(url: str) -> str:
     return urlunsplit((scheme, netloc, path, query, ""))
 
 
+def make_title_key(job: Job) -> str:
+    """Build a normalized company::title deduplication key."""
+    company = re.sub(r"\s+", " ", job.company.strip().lower())
+    title = re.sub(r"\s+", " ", job.title.strip().lower())
+    return f"{company}::{title}"
+
+
+def is_blocked_company(company: str) -> bool:
+    """Return True if company matches any blocked name (case-insensitive substring)."""
+    normalized = company.strip().lower()
+    if not normalized:
+        return False
+    return any(blocked in normalized for blocked in BLOCKED_COMPANIES)
+
+
 def is_allowed_location(location: str) -> bool:
     """Allow India, Remote/WFH, Worldwide, and APAC; exclude US-only locations."""
     text = location.strip()
@@ -194,7 +217,7 @@ def is_allowed_location(location: str) -> bool:
     return bool(ALLOWED_LOCATION_PATTERN.search(text))
 
 
-def matches_job(job: Job) -> bool:
+def _matches_criteria(job: Job) -> bool:
     """Return True if a job passes AI/ML, intern, seniority, and location filters."""
     title = job.title.strip()
     if not title or not job.url.strip():
@@ -212,6 +235,11 @@ def matches_job(job: Job) -> bool:
         return False
 
     return is_allowed_location(job.location)
+
+
+def matches_job(job: Job) -> bool:
+    """Return True if a job passes role, location, and company blocklist filters."""
+    return _matches_criteria(job) and not is_blocked_company(job.company)
 
 
 def _join_field(value: object) -> str:
@@ -513,41 +541,95 @@ def run_radar(
         dry_run = True
 
     seen = load_seen_jobs(seen_file)
-    all_jobs: list[Job] = []
+    sources = [
+        ("Himalayas", fetch_himalayas),
+        ("Remotive", fetch_remotive),
+        ("Arbeitnow", fetch_arbeitnow),
+        ("LinkedIn", fetch_linkedin),
+    ]
+    source_stats: dict[str, dict[str, int]] = {
+        name: {
+            "fetched": 0,
+            "matched": 0,
+            "blocked": 0,
+            "duplicate": 0,
+            "sent": 0,
+        }
+        for name, _ in sources
+    }
 
     with requests.Session() as session:
         session.headers.update(DEFAULT_HEADERS)
-        for fetcher in (fetch_himalayas, fetch_remotive, fetch_arbeitnow, fetch_linkedin):
-            all_jobs.extend(fetcher(session))
-
-        new_matches: list[tuple[str, Job]] = []
+        new_matches: list[tuple[str, str, str, Job]] = []
         run_keys: set[str] = set()
-        for job in all_jobs:
-            if not matches_job(job):
-                continue
-            key = normalize_url(job.url)
-            if not key or key in seen or key in run_keys:
-                continue
-            run_keys.add(key)
-            new_matches.append((key, job))
 
-        sent_count = 0
-        for key, job in new_matches:
+        for source_name, fetcher in sources:
+            jobs = fetcher(session)
+            stats = source_stats[source_name]
+            stats["fetched"] = len(jobs)
+
+            for job in jobs:
+                if not _matches_criteria(job):
+                    continue
+                if is_blocked_company(job.company):
+                    stats["blocked"] += 1
+                    continue
+                stats["matched"] += 1
+                url_key = normalize_url(job.url)
+                title_key = make_title_key(job)
+                if (
+                    not url_key
+                    or url_key in seen
+                    or title_key in seen
+                    or url_key in run_keys
+                    or title_key in run_keys
+                ):
+                    stats["duplicate"] += 1
+                    continue
+                run_keys.add(url_key)
+                run_keys.add(title_key)
+                new_matches.append((source_name, url_key, title_key, job))
+
+        for source_name, url_key, title_key, job in new_matches:
             if dry_run:
                 print_dry_run_alert(job)
-                sent_count += 1
+                source_stats[source_name]["sent"] += 1
             elif send_telegram_alert(job, bot_token, chat_id, session=session):
-                seen.add(key)
-                sent_count += 1
+                seen.add(url_key)
+                seen.add(title_key)
+                source_stats[source_name]["sent"] += 1
 
     if not dry_run:
         save_seen_jobs(seen, seen_file)
 
+    totals = {
+        key: sum(s[key] for s in source_stats.values())
+        for key in ("fetched", "matched", "blocked", "duplicate", "sent")
+    }
+    logger.info("source | fetched | matched | blocked | duplicate | sent")
+    for source_name, s in source_stats.items():
+        logger.info(
+            "%s | %d | %d | %d | %d | %d",
+            source_name,
+            s["fetched"],
+            s["matched"],
+            s["blocked"],
+            s["duplicate"],
+            s["sent"],
+        )
+    logger.info(
+        "TOTAL | %d | %d | %d | %d | %d",
+        totals["fetched"],
+        totals["matched"],
+        totals["blocked"],
+        totals["duplicate"],
+        totals["sent"],
+    )
     logger.info(
         "Scan complete: %d fetched, %d new matches, %d %s.",
-        len(all_jobs),
+        totals["fetched"],
         len(new_matches),
-        sent_count,
+        totals["sent"],
         "printed (dry-run)" if dry_run else "sent to Telegram",
     )
     return 0
