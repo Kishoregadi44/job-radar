@@ -1,3 +1,4 @@
+bharat academix::full stack developer internship
 bluebex::software engineer intern
 brick & bolt::intern - full stack development
 dexterz technology::data analyst intern
@@ -17,6 +18,7 @@ https://in.linkedin.com/jobs/view/backend-developer-intern-at-thinknovaa-pvt-ltd
 https://in.linkedin.com/jobs/view/data-analyst-intern-at-dexterz-technology-4505524363
 https://in.linkedin.com/jobs/view/data-analyst-intern-at-dexterz-technology-4505846289
 https://in.linkedin.com/jobs/view/data-analyst-intern-at-thinknovaa-4505513829
+https://in.linkedin.com/jobs/view/data-analyst-intern-at-voy-4506203665
 https://in.linkedin.com/jobs/view/data-analyst-intern-at-xander-continental-llp-4505522316
 https://in.linkedin.com/jobs/view/data-analyst-intern-at-xander-continental-llp-4505525162
 https://in.linkedin.com/jobs/view/data-analyst-intern-python-data-visualization-business-intelligence-at-college-kaksha-4505523526
@@ -35,6 +37,7 @@ https://in.linkedin.com/jobs/view/full-stack-ai-developer-intern-at-bildx-ai-450
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4505514781
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4505537680
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-unpaid-at-reedmesh-technologies-4505883188
+https://in.linkedin.com/jobs/view/full-stack-developer-internship-at-bharat-academix-4505095204
 https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4505532010
 https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4505541618
 https://in.linkedin.com/jobs/view/intern-full-stack-development-at-brick-bolt-4505580553
@@ -43,12 +46,17 @@ https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505537689
 https://in.linkedin.com/jobs/view/python-developer-intern-at-merit-match-4504794330
 https://in.linkedin.com/jobs/view/software-developer-intern-at-masotech-recruitment-rpo-4507019473
+https://in.linkedin.com/jobs/view/software-developer-internship-at-india-s-future-investors-money-entertainment-reality-show-4506231059
 https://in.linkedin.com/jobs/view/software-development-engineer-intern-at-mindtickle-4505555516
 https://in.linkedin.com/jobs/view/software-development-internship-at-vtag-software-4504743942
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4505050499
 https://in.linkedin.com/jobs/view/software-engineering-intern-ai-full-stack-%E2%80%93-remote-at-kovaan-4504753445
+https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649
+india's future investors - money entertainment reality show::software developer internship
+indiekidz gmbh::unpaid internship- ai-stable diffusion & generative ai image generation
 macroedtech™::ai/ml for space applications – research internship 2027
 masotech recruitment (rpo)::software developer intern
 merit & match::python developer intern
 profilent::artificial intelligence intern
 reedmesh technologies::full stack developer intern (unpaid)
+voy::data analyst intern
