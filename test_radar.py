@@ -75,3 +75,48 @@ def test_blocked_companies_filter() -> None:
     assert radar.is_blocked_company("Zetheta Algorithms") is True
     assert radar.is_blocked_company("Acme AI Labs") is False
     assert radar.matches_job(_make_job(company="ThinkNovaa Technologies")) is False
+
+
+def test_parse_greenhouse_payload() -> None:
+    payload = {
+        "jobs": [
+            {
+                "title": "AI Research Intern",
+                "location": {"name": "Bengaluru, India"},
+                "absolute_url": "https://boards.greenhouse.io/acme/jobs/123",
+            },
+            {
+                "title": "ML Intern",
+                "location": None,
+                "absolute_url": "https://boards.greenhouse.io/acme/jobs/456",
+            },
+            {
+                "title": "Data Science Intern",
+                "absolute_url": "https://boards.greenhouse.io/acme/jobs/789",
+            },
+            {
+                "title": "Missing URL Intern",
+                "location": {"name": "Remote"},
+            },
+        ]
+    }
+    jobs = radar.parse_greenhouse_payload(payload, "Acme AI")
+    assert len(jobs) == 3
+    assert jobs[0] == radar.Job(
+        title="AI Research Intern",
+        company="Acme AI",
+        location="Bengaluru, India",
+        url="https://boards.greenhouse.io/acme/jobs/123",
+        source="Greenhouse",
+    )
+    assert jobs[1].location == ""
+    assert jobs[2].location == ""
+
+
+def test_build_linkedin_urls_pagination_and_lookback() -> None:
+    urls = radar.build_linkedin_urls()
+    assert len(urls) == 3
+    assert all("f_TPR=r7200" in url for url in urls)
+    assert all("f_TPR=r86400" not in url for url in urls)
+    assert all("start=0" in url for url in urls)
+    assert urls == radar.LINKEDIN_URLS

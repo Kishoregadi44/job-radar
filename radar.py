@@ -42,10 +42,43 @@ DEFAULT_HEADERS = {
 HIMALAYAS_URL = "https://himalayas.app/jobs/api?limit=50"
 REMOTIVE_URL = "https://remotive.com/api/remote-jobs?limit=50"
 ARBEITNOW_URL = "https://www.arbeitnow.com/api/job-board-api"
-LINKEDIN_URLS = [
-    "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=(AI+OR+ML+OR+GenAI+OR+LLM)+intern&location=India&f_TPR=r86400&sortBy=DD&start=0",
-    "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=(Data+Science+OR+Data+Analytics+OR+Python)+intern&location=India&f_TPR=r86400&sortBy=DD&start=0",
-    "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software+Engineer+intern&location=India&f_TPR=r86400&sortBy=DD&start=0",
+LINKEDIN_KEYWORDS = [
+    "(AI+OR+ML+OR+GenAI+OR+LLM)+intern",
+    "(Data+Science+OR+Data+Analytics+OR+Python)+intern",
+    "Software+Engineer+intern",
+]
+LINKEDIN_LOOKBACK = "r7200"
+LINKEDIN_PAGES = (0,)
+
+
+def build_linkedin_urls(
+    keywords_list: Iterable[str] = LINKEDIN_KEYWORDS,
+    location: str = "India",
+    lookback: str = LINKEDIN_LOOKBACK,
+    pages: Iterable[int] = LINKEDIN_PAGES,
+) -> list[str]:
+    """Build paginated LinkedIn public guest search URLs."""
+    return [
+        (
+            "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
+            f"?keywords={keywords}&location={location}&f_TPR={lookback}&sortBy=DD&start={start}"
+        )
+        for keywords in keywords_list
+        for start in pages
+    ]
+
+
+LINKEDIN_URLS = build_linkedin_urls()
+
+GREENHOUSE_BOARDS: list[tuple[str, str]] = [
+    ("anthropic", "Anthropic"),
+    ("databricks", "Databricks"),
+    ("scaleai", "Scale AI"),
+    ("togetherai", "Together AI"),
+    ("groww", "Groww"),
+    ("stripe", "Stripe"),
+    ("cloudflare", "Cloudflare"),
+    ("gitlab", "GitLab"),
 ]
 
 AI_ML_PATTERN = re.compile(
@@ -364,6 +397,61 @@ def fetch_arbeitnow(session: requests.Session) -> list[Job]:
         return []
 
 
+def parse_greenhouse_payload(payload: object, company: str) -> list[Job]:
+    """Parse a Greenhouse board JSON payload into Job records."""
+    raw_jobs = payload.get("jobs", []) if isinstance(payload, dict) else []
+    jobs: list[Job] = []
+    for item in raw_jobs:
+        if not isinstance(item, dict):
+            continue
+        title = str(item.get("title") or "").strip()
+        url = str(item.get("absolute_url") or "").strip()
+        if not title or not url:
+            continue
+        loc_obj = item.get("location")
+        location = (
+            str(loc_obj.get("name") or "").strip()
+            if isinstance(loc_obj, dict)
+            else ""
+        )
+        jobs.append(
+            Job(
+                title=title,
+                company=company,
+                location=location,
+                url=url,
+                source="Greenhouse",
+            )
+        )
+    return jobs
+
+
+def fetch_greenhouse_jobs(
+    session: requests.Session,
+    boards: Iterable[tuple[str, str]] = GREENHOUSE_BOARDS,
+) -> list[Job]:
+    """Fetch job listings from public Greenhouse JSON boards."""
+    jobs: list[Job] = []
+    for board_token, company in boards:
+        url = f"https://boards-api.greenhouse.io/v1/boards/{board_token}/jobs"
+        try:
+            response = session.get(url, timeout=REQUEST_TIMEOUT)
+            if response.status_code != 200:
+                logger.warning(
+                    "Greenhouse board %s returned HTTP %d; skipping.",
+                    board_token,
+                    response.status_code,
+                )
+                continue
+            batch = parse_greenhouse_payload(response.json(), company)
+            logger.info("Greenhouse (%s): fetched %d jobs", board_token, len(batch))
+            jobs.extend(batch)
+        except (requests.RequestException, ValueError, TypeError) as exc:
+            logger.warning("Greenhouse board %s fetch failed: %s", board_token, exc)
+    logger.info("Greenhouse: fetched %d total jobs", len(jobs))
+    return jobs
+
+
 def parse_linkedin_html(markup: str) -> list[Job]:
     """Parse LinkedIn public guest job search HTML into Job records."""
     soup = BeautifulSoup(markup, "html.parser")
@@ -405,7 +493,7 @@ def fetch_linkedin(session: requests.Session) -> list[Job]:
     jobs: list[Job] = []
     for index, url in enumerate(LINKEDIN_URLS):
         if index > 0:
-            time.sleep(2)
+            time.sleep(5)
         try:
             response = session.get(url, timeout=REQUEST_TIMEOUT)
             if response.status_code == 429:
@@ -545,6 +633,7 @@ def run_radar(
         ("Himalayas", fetch_himalayas),
         ("Remotive", fetch_remotive),
         ("Arbeitnow", fetch_arbeitnow),
+        ("Greenhouse", fetch_greenhouse_jobs),
         ("LinkedIn", fetch_linkedin),
     ]
     source_stats: dict[str, dict[str, int]] = {
