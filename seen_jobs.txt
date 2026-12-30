@@ -5,6 +5,7 @@ brick & bolt::intern - full stack development
 dexterz technology::data analyst intern
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4504741306
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4504759226
+https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4505709072
 https://in.linkedin.com/jobs/view/ai-engineer-intern-at-forman-technology-4505560763
 https://in.linkedin.com/jobs/view/ai-ml-for-space-applications-%E2%80%93-research-internship-2027-at-macroedtech%E2%84%A2-4505014827
 https://in.linkedin.com/jobs/view/ai-ml-python-internship-in-navi-mumbai-at-bizlem-private-limited-4507318562
@@ -61,6 +62,7 @@ india's future investors - money entertainment reality show::software developer 
 indiekidz gmbh::unpaid internship- ai-stable diffusion & generative ai image generation
 internshala::software development engineering (app) internship in gurgaon
 khichad technologies::software engineer intern
+macroedtech™::agentic ai research & development intern
 macroedtech™::ai/ml for space applications – research internship 2027
 masotech recruitment (rpo)::software developer intern
 merit & match::python developer intern
