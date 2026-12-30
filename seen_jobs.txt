@@ -47,20 +47,24 @@ https://in.linkedin.com/jobs/view/java-software-engineer-intern-graduates-only-a
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505520499
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505537689
 https://in.linkedin.com/jobs/view/python-developer-intern-at-merit-match-4504794330
+https://in.linkedin.com/jobs/view/sde-intern-%E2%80%93-backend-ai-engineering-at-plum-4505385304
 https://in.linkedin.com/jobs/view/software-developer-intern-at-masotech-recruitment-rpo-4507019473
 https://in.linkedin.com/jobs/view/software-developer-internship-at-india-s-future-investors-money-entertainment-reality-show-4506231059
 https://in.linkedin.com/jobs/view/software-development-engineer-intern-at-mindtickle-4505555516
 https://in.linkedin.com/jobs/view/software-development-engineering-app-internship-in-gurgaon-at-internshala-4507324291
 https://in.linkedin.com/jobs/view/software-development-internship-at-vtag-software-4504743942
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4505050499
+https://in.linkedin.com/jobs/view/software-engineer-intern-at-khichad-technologies-4506516594
 https://in.linkedin.com/jobs/view/software-engineering-intern-ai-full-stack-%E2%80%93-remote-at-kovaan-4504753445
 https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649
 india's future investors - money entertainment reality show::software developer internship
 indiekidz gmbh::unpaid internship- ai-stable diffusion & generative ai image generation
 internshala::software development engineering (app) internship in gurgaon
+khichad technologies::software engineer intern
 macroedtech™::ai/ml for space applications – research internship 2027
 masotech recruitment (rpo)::software developer intern
 merit & match::python developer intern
+plum::sde intern – backend & ai engineering
 profilent::artificial intelligence intern
 reedmesh technologies::full stack developer intern (unpaid)
 voy::data analyst intern
