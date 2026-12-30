@@ -1,5 +1,7 @@
+aci worldwide::intern software engineering
 bharat academix::full stack developer internship
 bizlem private limited::ai/ml & python internship in navi mumbai
+biznexxa::frontend developer intern
 bluebex::software engineer intern
 brick & bolt::intern - full stack development
 dexterz technology::data analyst intern
@@ -36,6 +38,7 @@ https://in.linkedin.com/jobs/view/data-science-intern-at-xander-continental-llp-
 https://in.linkedin.com/jobs/view/data-science-intern-at-zetheta-algorithms-private-limited-4505515928
 https://in.linkedin.com/jobs/view/data-science-intern-python-machine-learning-data-analytics-at-college-kaksha-4505511982
 https://in.linkedin.com/jobs/view/data-science-intern-python-machine-learning-data-analytics-at-college-kaksha-4505566059
+https://in.linkedin.com/jobs/view/frontend-developer-intern-at-biznexxa-4506575330
 https://in.linkedin.com/jobs/view/full-stack-ai-developer-intern-at-bildx-ai-4506655273
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4505514781
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4505537680
@@ -44,6 +47,7 @@ https://in.linkedin.com/jobs/view/full-stack-developer-internship-at-bharat-acad
 https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4505532010
 https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4505541618
 https://in.linkedin.com/jobs/view/intern-full-stack-development-at-brick-bolt-4505580553
+https://in.linkedin.com/jobs/view/intern-software-engineering-at-aci-worldwide-4506565365
 https://in.linkedin.com/jobs/view/java-software-engineer-intern-graduates-only-at-ideactra-4505556912
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505520499
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505537689
