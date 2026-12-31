@@ -1,4 +1,5 @@
 aci worldwide::intern software engineering
+ai startup impact::software engineer intern
 bharat academix::full stack developer internship
 bizlem private limited::ai/ml & python internship in navi mumbai
 biznexxa::frontend developer intern
@@ -64,6 +65,7 @@ https://in.linkedin.com/jobs/view/software-developer-internship-at-india-s-futur
 https://in.linkedin.com/jobs/view/software-development-engineer-intern-at-mindtickle-4505555516
 https://in.linkedin.com/jobs/view/software-development-engineering-app-internship-in-gurgaon-at-internshala-4507324291
 https://in.linkedin.com/jobs/view/software-development-internship-at-vtag-software-4504743942
+https://in.linkedin.com/jobs/view/software-engineer-intern-at-ai-startup-impact-4506599216
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4505050499
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-khichad-technologies-4506516594
 https://in.linkedin.com/jobs/view/software-engineering-intern-ai-full-stack-%E2%80%93-remote-at-kovaan-4504753445
