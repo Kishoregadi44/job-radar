@@ -9,6 +9,7 @@ brick & bolt::intern - full stack development
 dexterz technology::data analyst intern
 experiences digital::ai agent development internship in gurgaon
 fastesthr::artificial intelligence intern
+https://in.linkedin.com/jobs/view/agentic-ai-intern-at-primebook-4506724099
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4504741306
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4504759226
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4505709072
@@ -37,6 +38,7 @@ https://in.linkedin.com/jobs/view/data-analyst-intern-at-xander-continental-llp-
 https://in.linkedin.com/jobs/view/data-analyst-intern-python-data-visualization-business-intelligence-at-college-kaksha-4505523526
 https://in.linkedin.com/jobs/view/data-analyst-intern-python-sql-data-visualization-at-college-kaksha-4505548833
 https://in.linkedin.com/jobs/view/data-analyst-trainee-at-medtoureasy-abu-dhabi-4505726462
+https://in.linkedin.com/jobs/view/data-analytics-trainee-at-medtoureasy-hyderabad-4505732813
 https://in.linkedin.com/jobs/view/data-science-intern-at-jobs4panindia-4505520479
 https://in.linkedin.com/jobs/view/data-science-intern-at-jobs4panindia-4505545387
 https://in.linkedin.com/jobs/view/data-science-intern-at-thinknovaa-4505528280
@@ -90,8 +92,10 @@ macroedtech™::ai/ml for space applications – research internship 2027
 macroedtech™::machine learning engineer intern – healthcare
 masotech recruitment (rpo)::software developer intern
 medtoureasy abu dhabi::data analyst trainee
+medtoureasy hyderabad::data analytics trainee
 merit & match::python developer intern
 plum::sde intern – backend & ai engineering
+primebook::agentic ai intern
 profilent::artificial intelligence intern
 quick alert ai::full stack development internship in mumbai
 reedmesh technologies::full stack developer intern (unpaid)
