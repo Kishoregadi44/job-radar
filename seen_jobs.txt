@@ -28,6 +28,7 @@ https://in.linkedin.com/jobs/view/ai-content-editor-intern-at-primebook-45067213
 https://in.linkedin.com/jobs/view/ai-design-video-creator-intern-at-digital-friend-4505738537
 https://in.linkedin.com/jobs/view/ai-engineer-intern-at-forman-technology-4505560763
 https://in.linkedin.com/jobs/view/ai-intern-at-india-s-future-investors-money-entertainment-reality-show-4506590748
+https://in.linkedin.com/jobs/view/ai-machine-learning-intern-at-sunsystechsol-pvt-ltd-4505756503
 https://in.linkedin.com/jobs/view/ai-ml-for-space-applications-%E2%80%93-research-internship-2027-at-macroedtech%E2%84%A2-4505014827
 https://in.linkedin.com/jobs/view/ai-ml-python-internship-in-navi-mumbai-at-bizlem-private-limited-4507318562
 https://in.linkedin.com/jobs/view/ai-prompt-engineering-intern-generative-ai-prompt-design-ai-tools-at-college-kaksha-4505514854
@@ -126,6 +127,7 @@ profilent::artificial intelligence intern
 quantemio::quantitative research intern financial engineering research intern ai/ml research intern quantitative developer (python/c++) low-latency c++ & systems developer fpga & hardware research intern
 quick alert ai::full stack development internship in mumbai
 reedmesh technologies::full stack developer intern (unpaid)
+sunsystechsol pvt. ltd.::ai/ machine learning intern
 sunsystechsol pvt. ltd.::full stack developer intern
 syplat labs private limited::ai & cloud engineering intern
 talent to opportunity::data analyst intern
