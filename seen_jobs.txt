@@ -7,6 +7,8 @@ biznexxa::frontend developer intern
 bluebex::software engineer intern
 brick & bolt::intern - full stack development
 dexterz technology::data analyst intern
+digikore studios::gen ai intern
+digital friend::ai design & video creator intern
 experiences digital::ai agent development internship in gurgaon
 fastesthr::artificial intelligence intern
 https://in.linkedin.com/jobs/view/agentic-ai-intern-at-primebook-4506724099
@@ -14,6 +16,7 @@ https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macr
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4504759226
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4505709072
 https://in.linkedin.com/jobs/view/ai-agent-development-internship-in-gurgaon-at-experiences-digital-4507548161
+https://in.linkedin.com/jobs/view/ai-design-video-creator-intern-at-digital-friend-4505738537
 https://in.linkedin.com/jobs/view/ai-engineer-intern-at-forman-technology-4505560763
 https://in.linkedin.com/jobs/view/ai-intern-at-india-s-future-investors-money-entertainment-reality-show-4506590748
 https://in.linkedin.com/jobs/view/ai-ml-for-space-applications-%E2%80%93-research-internship-2027-at-macroedtech%E2%84%A2-4505014827
@@ -61,6 +64,7 @@ https://in.linkedin.com/jobs/view/full-stack-development-internship-in-mumbai-at
 https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4505532010
 https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4505541618
 https://in.linkedin.com/jobs/view/fullstack-web-development-intern-at-talent-to-opportunity-4507555690
+https://in.linkedin.com/jobs/view/gen-ai-intern-at-digikore-studios-4505749166
 https://in.linkedin.com/jobs/view/intern-full-stack-development-at-brick-bolt-4505580553
 https://in.linkedin.com/jobs/view/intern-software-engineering-at-aci-worldwide-4506565365
 https://in.linkedin.com/jobs/view/java-software-engineer-intern-graduates-only-at-ideactra-4505556912
