@@ -1,4 +1,5 @@
 aci worldwide::intern software engineering
+agzus technology solutions::frontend development intern
 ai startup impact::software engineer intern
 aspire10x::machine learning research intern — pharmaceutical r&d & drug safety
 bharat academix::full stack developer internship
@@ -64,6 +65,7 @@ https://in.linkedin.com/jobs/view/data-science-intern-python-machine-learning-da
 https://in.linkedin.com/jobs/view/data-science-intern-python-machine-learning-data-analytics-at-college-kaksha-4505566059
 https://in.linkedin.com/jobs/view/frontend-developer-intern-at-biznexxa-4506575330
 https://in.linkedin.com/jobs/view/frontend-developer-intern-at-dexterz-technology-4506709889
+https://in.linkedin.com/jobs/view/frontend-development-intern-at-agzus-technology-solutions-4505755412
 https://in.linkedin.com/jobs/view/frontend-development-intern-at-talent-to-opportunity-4507564096
 https://in.linkedin.com/jobs/view/full-stack-ai-developer-intern-at-bildx-ai-4506655273
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-sunsystechsol-pvt-ltd-4505739013
