@@ -8,6 +8,7 @@ bluebex::software engineer intern
 brick & bolt::intern - full stack development
 dexterz technology::data analyst intern
 experiences digital::ai agent development internship in gurgaon
+fastesthr::artificial intelligence intern
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4504741306
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4504759226
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4505709072
@@ -19,6 +20,7 @@ https://in.linkedin.com/jobs/view/ai-ml-python-internship-in-navi-mumbai-at-bizl
 https://in.linkedin.com/jobs/view/ai-prompt-engineering-intern-generative-ai-prompt-design-ai-tools-at-college-kaksha-4505514854
 https://in.linkedin.com/jobs/view/ai-prompt-engineering-intern-generative-ai-prompt-design-ai-tools-at-college-kaksha-4505550704
 https://in.linkedin.com/jobs/view/artificial-intelligence-ai-intern-at-fully-promoted-india-4505552310
+https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-fastesthr-4506703421
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-jobs4panindia-4505531143
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-jobs4panindia-4505548389
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-profilent-4505887002
@@ -48,6 +50,7 @@ https://in.linkedin.com/jobs/view/data-science-intern-python-machine-learning-da
 https://in.linkedin.com/jobs/view/frontend-developer-intern-at-biznexxa-4506575330
 https://in.linkedin.com/jobs/view/frontend-development-intern-at-talent-to-opportunity-4507564096
 https://in.linkedin.com/jobs/view/full-stack-ai-developer-intern-at-bildx-ai-4506655273
+https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-sunsystechsol-pvt-ltd-4505739013
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4505514781
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4505537680
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-unpaid-at-reedmesh-technologies-4505883188
@@ -92,6 +95,7 @@ plum::sde intern – backend & ai engineering
 profilent::artificial intelligence intern
 quick alert ai::full stack development internship in mumbai
 reedmesh technologies::full stack developer intern (unpaid)
+sunsystechsol pvt. ltd.::full stack developer intern
 talent to opportunity::data analyst intern
 talent to opportunity::frontend development intern
 talent to opportunity::fullstack web development intern
