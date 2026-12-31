@@ -103,6 +103,7 @@ https://in.linkedin.com/jobs/view/software-development-internship-at-vtag-softwa
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-ai-startup-impact-4506599216
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4505050499
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-khichad-technologies-4506516594
+https://in.linkedin.com/jobs/view/software-engineer-intern-at-prakram-4506750448
 https://in.linkedin.com/jobs/view/software-engineering-intern-ai-full-stack-%E2%80%93-remote-at-kovaan-4504753445
 https://in.linkedin.com/jobs/view/software-engineering-phd-intern-summer-2027-at-google-4462934581
 https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649
@@ -123,6 +124,7 @@ merit & match::python developer intern
 mycpe one::artificial intelligence intern
 philips::intern - software developer
 plum::sde intern – backend & ai engineering
+prakram::software engineer intern
 primebook::agentic ai intern
 primebook::ai content editor intern
 profilent::artificial intelligence intern
