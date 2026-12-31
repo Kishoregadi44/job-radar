@@ -6,6 +6,7 @@ bizlem private limited::ai/ml & python internship in navi mumbai
 biznexxa::frontend developer intern
 bluebex::software engineer intern
 brick & bolt::intern - full stack development
+businessgarh®- one-stop platform for startups & entrepreneurs::ai & automation intern
 dexterz technology::data analyst intern
 dexterz technology::frontend developer intern
 digikore studios::gen ai intern
@@ -18,6 +19,7 @@ https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macr
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4504759226
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4505709072
 https://in.linkedin.com/jobs/view/ai-agent-development-internship-in-gurgaon-at-experiences-digital-4507548161
+https://in.linkedin.com/jobs/view/ai-automation-intern-at-businessgarh%C2%AE-one-stop-platform-for-startups-entrepreneurs-4505761026
 https://in.linkedin.com/jobs/view/ai-cloud-engineering-intern-at-syplat-labs-private-limited-4505732941
 https://in.linkedin.com/jobs/view/ai-content-editor-intern-at-primebook-4506721337
 https://in.linkedin.com/jobs/view/ai-design-video-creator-intern-at-digital-friend-4505738537
@@ -31,6 +33,7 @@ https://in.linkedin.com/jobs/view/artificial-intelligence-ai-intern-at-fully-pro
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-fastesthr-4506703421
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-jobs4panindia-4505531143
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-jobs4panindia-4505548389
+https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-mycpe-one-4506715834
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-profilent-4505887002
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-thinknovaa-pvt-ltd-4505523470
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-thinknovaa-pvt-ltd-4505552190
@@ -81,6 +84,7 @@ https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-
 https://in.linkedin.com/jobs/view/machine-learning-research-intern-%E2%80%94-pharmaceutical-r-d-drug-safety-at-aspire10x-4505711944
 https://in.linkedin.com/jobs/view/python-cybersecurity-intern-at-krunalkumar-shah-4505709911
 https://in.linkedin.com/jobs/view/python-developer-intern-at-merit-match-4504794330
+https://in.linkedin.com/jobs/view/quantitative-research-intern-financial-engineering-research-intern-ai-ml-research-intern-quantitative-developer-python-c%2B%2B-low-latency-c%2B%2B-systems-developer-fpga-hardware-research-intern-at-quantemio-4505750430
 https://in.linkedin.com/jobs/view/sde-intern-%E2%80%93-backend-ai-engineering-at-plum-4505385304
 https://in.linkedin.com/jobs/view/software-developer-intern-at-masotech-recruitment-rpo-4507019473
 https://in.linkedin.com/jobs/view/software-developer-internship-at-india-s-future-investors-money-entertainment-reality-show-4506231059
@@ -107,11 +111,13 @@ medtoureasy abu dhabi::data analyst trainee
 medtoureasy bengaluru::data analyst trainee
 medtoureasy hyderabad::data analytics trainee
 merit & match::python developer intern
+mycpe one::artificial intelligence intern
 philips::intern - software developer
 plum::sde intern – backend & ai engineering
 primebook::agentic ai intern
 primebook::ai content editor intern
 profilent::artificial intelligence intern
+quantemio::quantitative research intern financial engineering research intern ai/ml research intern quantitative developer (python/c++) low-latency c++ & systems developer fpga & hardware research intern
 quick alert ai::full stack development internship in mumbai
 reedmesh technologies::full stack developer intern (unpaid)
 sunsystechsol pvt. ltd.::full stack developer intern
