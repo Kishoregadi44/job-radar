@@ -18,6 +18,7 @@ https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macr
 https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macroedtech%E2%84%A2-4505709072
 https://in.linkedin.com/jobs/view/ai-agent-development-internship-in-gurgaon-at-experiences-digital-4507548161
 https://in.linkedin.com/jobs/view/ai-cloud-engineering-intern-at-syplat-labs-private-limited-4505732941
+https://in.linkedin.com/jobs/view/ai-content-editor-intern-at-primebook-4506721337
 https://in.linkedin.com/jobs/view/ai-design-video-creator-intern-at-digital-friend-4505738537
 https://in.linkedin.com/jobs/view/ai-engineer-intern-at-forman-technology-4505560763
 https://in.linkedin.com/jobs/view/ai-intern-at-india-s-future-investors-money-entertainment-reality-show-4506590748
@@ -107,6 +108,7 @@ merit & match::python developer intern
 philips::intern - software developer
 plum::sde intern – backend & ai engineering
 primebook::agentic ai intern
+primebook::ai content editor intern
 profilent::artificial intelligence intern
 quick alert ai::full stack development internship in mumbai
 reedmesh technologies::full stack developer intern (unpaid)
