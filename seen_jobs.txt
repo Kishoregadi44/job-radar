@@ -41,6 +41,7 @@ https://in.linkedin.com/jobs/view/data-science-intern-at-zetheta-algorithms-priv
 https://in.linkedin.com/jobs/view/data-science-intern-python-machine-learning-data-analytics-at-college-kaksha-4505511982
 https://in.linkedin.com/jobs/view/data-science-intern-python-machine-learning-data-analytics-at-college-kaksha-4505566059
 https://in.linkedin.com/jobs/view/frontend-developer-intern-at-biznexxa-4506575330
+https://in.linkedin.com/jobs/view/frontend-development-intern-at-talent-to-opportunity-4507564096
 https://in.linkedin.com/jobs/view/full-stack-ai-developer-intern-at-bildx-ai-4506655273
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4505514781
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4505537680
@@ -49,11 +50,13 @@ https://in.linkedin.com/jobs/view/full-stack-developer-internship-at-bharat-acad
 https://in.linkedin.com/jobs/view/full-stack-development-internship-in-mumbai-at-quick-alert-ai-4507544303
 https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4505532010
 https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4505541618
+https://in.linkedin.com/jobs/view/fullstack-web-development-intern-at-talent-to-opportunity-4507555690
 https://in.linkedin.com/jobs/view/intern-full-stack-development-at-brick-bolt-4505580553
 https://in.linkedin.com/jobs/view/intern-software-engineering-at-aci-worldwide-4506565365
 https://in.linkedin.com/jobs/view/java-software-engineer-intern-graduates-only-at-ideactra-4505556912
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505520499
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505537689
+https://in.linkedin.com/jobs/view/python-cybersecurity-intern-at-krunalkumar-shah-4505709911
 https://in.linkedin.com/jobs/view/python-developer-intern-at-merit-match-4504794330
 https://in.linkedin.com/jobs/view/sde-intern-%E2%80%93-backend-ai-engineering-at-plum-4505385304
 https://in.linkedin.com/jobs/view/software-developer-intern-at-masotech-recruitment-rpo-4507019473
@@ -69,6 +72,7 @@ india's future investors - money entertainment reality show::software developer 
 indiekidz gmbh::unpaid internship- ai-stable diffusion & generative ai image generation
 internshala::software development engineering (app) internship in gurgaon
 khichad technologies::software engineer intern
+krunalkumar shah::python cybersecurity intern
 macroedtech™::agentic ai research & development intern
 macroedtech™::ai/ml for space applications – research internship 2027
 masotech recruitment (rpo)::software developer intern
@@ -77,4 +81,6 @@ plum::sde intern – backend & ai engineering
 profilent::artificial intelligence intern
 quick alert ai::full stack development internship in mumbai
 reedmesh technologies::full stack developer intern (unpaid)
+talent to opportunity::frontend development intern
+talent to opportunity::fullstack web development intern
 voy::data analyst intern
