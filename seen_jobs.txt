@@ -101,6 +101,7 @@ https://in.linkedin.com/jobs/view/software-developer-internship-at-india-s-futur
 https://in.linkedin.com/jobs/view/software-development-engineer-intern-at-mindtickle-4505555516
 https://in.linkedin.com/jobs/view/software-development-engineering-app-internship-in-gurgaon-at-internshala-4507324291
 https://in.linkedin.com/jobs/view/software-development-internship-at-vtag-software-4504743942
+https://in.linkedin.com/jobs/view/software-development-internship-in-vadodara-at-prahari-technologies-4507837977
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-ai-startup-impact-4506599216
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4505050499
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-khichad-technologies-4506516594
@@ -126,6 +127,7 @@ merit & match::python developer intern
 mycpe one::artificial intelligence intern
 philips::intern - software developer
 plum::sde intern – backend & ai engineering
+prahari technologies::software development internship in vadodara
 prakram::software engineer intern
 primebook::agentic ai intern
 primebook::ai content editor intern
