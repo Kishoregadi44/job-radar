@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 from dataclasses import dataclass
+from datetime import datetime, timezone
 import html
 import logging
 import os
@@ -79,6 +80,10 @@ GREENHOUSE_BOARDS: list[tuple[str, str]] = [
     ("stripe", "Stripe"),
     ("cloudflare", "Cloudflare"),
     ("gitlab", "GitLab"),
+    ("rubrik", "Rubrik"),
+    ("coinbase", "Coinbase"),
+    ("mongodb", "MongoDB"),
+    ("datadog", "Datadog"),
 ]
 
 AI_ML_PATTERN = re.compile(
@@ -488,33 +493,69 @@ def parse_linkedin_html(markup: str) -> list[Job]:
     return jobs
 
 
+def select_linkedin_queries(
+    queries: list[str] = LINKEDIN_URLS,
+    now: datetime | None = None,
+) -> tuple[int, list[str]]:
+    """Select one LinkedIn query per 15-minute UTC window."""
+    if not queries:
+        return 0, []
+    current = now if now is not None else datetime.now(timezone.utc)
+    idx = (current.minute // 15) % len(queries)
+    return idx, [queries[idx]]
+
+
 def fetch_linkedin(session: requests.Session) -> list[Job]:
     """Fetch recent intern listings from LinkedIn's public guest endpoints."""
     jobs: list[Job] = []
-    for index, url in enumerate(LINKEDIN_URLS):
-        if index > 0:
+    queries = list(LINKEDIN_URLS)
+    if not queries:
+        return jobs
+
+    idx, active_queries = select_linkedin_queries(queries)
+    total_queries = len(queries)
+    logger.info(
+        "LinkedIn: running rotated query %d/%d",
+        idx + 1,
+        total_queries,
+    )
+
+    for offset, url in enumerate(active_queries):
+        if offset > 0:
             time.sleep(5)
         try:
             response = session.get(url, timeout=REQUEST_TIMEOUT)
             if response.status_code == 429:
                 logger.warning(
-                    "LinkedIn query %d returned HTTP 429 (rate limited); skipping.",
-                    index + 1,
+                    "LinkedIn query %d/%d returned HTTP 429 (rate limited); skipping.",
+                    idx + 1,
+                    total_queries,
                 )
                 continue
             if response.status_code != 200:
                 logger.warning(
-                    "LinkedIn query %d returned HTTP %d; skipping.",
-                    index + 1,
+                    "LinkedIn query %d/%d returned HTTP %d; skipping.",
+                    idx + 1,
+                    total_queries,
                     response.status_code,
                 )
                 continue
 
             batch = parse_linkedin_html(response.text)
-            logger.info("LinkedIn query %d: fetched %d jobs", index + 1, len(batch))
+            logger.info(
+                "LinkedIn query %d/%d: fetched %d jobs",
+                idx + 1,
+                total_queries,
+                len(batch),
+            )
             jobs.extend(batch)
         except requests.RequestException as exc:
-            logger.warning("LinkedIn query %d fetch failed: %s", index + 1, exc)
+            logger.warning(
+                "LinkedIn query %d/%d fetch failed: %s",
+                idx + 1,
+                total_queries,
+                exc,
+            )
 
     logger.info("LinkedIn: fetched %d total jobs", len(jobs))
     return jobs

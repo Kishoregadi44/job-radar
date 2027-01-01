@@ -1,5 +1,7 @@
 """Unit tests for AI Internship Early Alert Radar."""
 
+from datetime import datetime, timezone
+
 import radar
 
 
@@ -120,3 +122,13 @@ def test_build_linkedin_urls_pagination_and_lookback() -> None:
     assert all("f_TPR=r86400" not in url for url in urls)
     assert all("start=0" in url for url in urls)
     assert urls == radar.LINKEDIN_URLS
+
+
+def test_select_linkedin_query_rotation() -> None:
+    queries = radar.build_linkedin_urls()
+    for minute, expected_idx in [(0, 0), (14, 0), (15, 1), (30, 2), (45, 0)]:
+        now = datetime(2027, 1, 1, 12, minute, tzinfo=timezone.utc)
+        idx, active = radar.select_linkedin_queries(queries, now=now)
+        assert idx == expected_idx
+        assert len(active) == 1
+        assert active[0] == queries[expected_idx]
