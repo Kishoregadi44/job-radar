@@ -99,6 +99,7 @@ https://in.linkedin.com/jobs/view/python-cybersecurity-intern-at-krunalkumar-sha
 https://in.linkedin.com/jobs/view/python-developer-intern-at-merit-match-4504794330
 https://in.linkedin.com/jobs/view/quantitative-research-intern-financial-engineering-research-intern-ai-ml-research-intern-quantitative-developer-python-c%2B%2B-low-latency-c%2B%2B-systems-developer-fpga-hardware-research-intern-at-quantemio-4505750430
 https://in.linkedin.com/jobs/view/sde-intern-%E2%80%93-backend-ai-engineering-at-plum-4505385304
+https://in.linkedin.com/jobs/view/shizi-ai-crm-hiring-business-development-executive-bde-intern-strictly-lucknow-office-only-no-wfh-no-relocation-at-shizi-%E2%80%A2-ai-crm-4506766471
 https://in.linkedin.com/jobs/view/software-developer-intern-at-masotech-recruitment-rpo-4507019473
 https://in.linkedin.com/jobs/view/software-developer-internship-at-india-s-future-investors-money-entertainment-reality-show-4506231059
 https://in.linkedin.com/jobs/view/software-development-engineer-intern-at-mindtickle-4505555516
@@ -139,6 +140,7 @@ profilent::artificial intelligence intern
 quantemio::quantitative research intern financial engineering research intern ai/ml research intern quantitative developer (python/c++) low-latency c++ & systems developer fpga & hardware research intern
 quick alert ai::full stack development internship in mumbai
 reedmesh technologies::full stack developer intern (unpaid)
+shizi • ai crm::shizi ai crm hiring business development executive (bde) intern: strictly lucknow office only (no wfh, no relocation)
 sunsystechsol pvt. ltd.::ai/ machine learning intern
 sunsystechsol pvt. ltd.::full stack developer intern
 syplat labs private limited::ai & cloud engineering intern
