@@ -104,6 +104,7 @@ https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505537689
 https://in.linkedin.com/jobs/view/machine-learning-research-intern-%E2%80%94-pharmaceutical-r-d-drug-safety-at-aspire10x-4505711944
 https://in.linkedin.com/jobs/view/prompt-engineering-intern-at-kaushalsaathi-4506764518
+https://in.linkedin.com/jobs/view/prompt-engineering-intern-at-sunsystechsol-pvt-ltd-4506006528
 https://in.linkedin.com/jobs/view/python-cybersecurity-intern-at-krunalkumar-shah-4505709911
 https://in.linkedin.com/jobs/view/python-developer-intern-at-merit-match-4504794330
 https://in.linkedin.com/jobs/view/quantitative-research-intern-financial-engineering-research-intern-ai-ml-research-intern-quantitative-developer-python-c%2B%2B-low-latency-c%2B%2B-systems-developer-fpga-hardware-research-intern-at-quantemio-4505750430
@@ -160,6 +161,7 @@ shizi • ai crm::shizi ai crm hiring business development executive (bde) inter
 shree sai t/a weavinghands rugs pvt ltd::ai content creation & crm intern
 sunsystechsol pvt. ltd.::ai/ machine learning intern
 sunsystechsol pvt. ltd.::full stack developer intern
+sunsystechsol pvt. ltd.::prompt engineering intern
 syplat labs private limited::ai & cloud engineering intern
 talent to opportunity::data analyst intern
 talent to opportunity::frontend development intern
