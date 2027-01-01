@@ -92,6 +92,7 @@ https://in.linkedin.com/jobs/view/machine-learning-engineer-intern-%E2%80%93-hea
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505520499
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505537689
 https://in.linkedin.com/jobs/view/machine-learning-research-intern-%E2%80%94-pharmaceutical-r-d-drug-safety-at-aspire10x-4505711944
+https://in.linkedin.com/jobs/view/prompt-engineering-intern-at-kaushalsaathi-4506764518
 https://in.linkedin.com/jobs/view/python-cybersecurity-intern-at-krunalkumar-shah-4505709911
 https://in.linkedin.com/jobs/view/python-developer-intern-at-merit-match-4504794330
 https://in.linkedin.com/jobs/view/quantitative-research-intern-financial-engineering-research-intern-ai-ml-research-intern-quantitative-developer-python-c%2B%2B-low-latency-c%2B%2B-systems-developer-fpga-hardware-research-intern-at-quantemio-4505750430
@@ -114,6 +115,7 @@ india's future investors - money entertainment reality show::ai intern
 india's future investors - money entertainment reality show::software developer internship
 indiekidz gmbh::unpaid internship- ai-stable diffusion & generative ai image generation
 internshala::software development engineering (app) internship in gurgaon
+kaushalsaathi::prompt engineering intern
 khichad technologies::software engineer intern
 krunalkumar shah::python cybersecurity intern
 macroedtech™::agentic ai research & development intern
