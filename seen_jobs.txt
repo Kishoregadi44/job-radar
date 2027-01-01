@@ -18,6 +18,7 @@ fastesthr::artificial intelligence intern
 fireblaze ai school::full stack development intern
 future interns::full stack engineering intern
 future interns::generative ai intern
+future interns::machine learning intern
 global consulting gc.::data analyst intern / associate - walkin interview
 google::software engineering phd intern, summer 2027
 greendzine technologies pvt. ltd.::robotics & ai (internship)
@@ -96,6 +97,7 @@ https://in.linkedin.com/jobs/view/intern-software-developer-at-philips-450672528
 https://in.linkedin.com/jobs/view/intern-software-engineering-at-aci-worldwide-4506565365
 https://in.linkedin.com/jobs/view/java-software-engineer-intern-graduates-only-at-ideactra-4505556912
 https://in.linkedin.com/jobs/view/machine-learning-engineer-intern-%E2%80%93-healthcare-at-macroedtech%E2%84%A2-4505736257
+https://in.linkedin.com/jobs/view/machine-learning-intern-at-future-interns-4506001553
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505520499
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505537689
 https://in.linkedin.com/jobs/view/machine-learning-research-intern-%E2%80%94-pharmaceutical-r-d-drug-safety-at-aspire10x-4505711944
