@@ -15,6 +15,7 @@ digikore studios::gen ai intern
 digital friend::ai design & video creator intern
 experiences digital::ai agent development internship in gurgaon
 fastesthr::artificial intelligence intern
+fireblaze ai school::full stack development intern
 future interns::full stack engineering intern
 future interns::generative ai intern
 global consulting gc.::data analyst intern / associate - walkin interview
@@ -26,12 +27,14 @@ https://in.linkedin.com/jobs/view/agentic-ai-research-development-intern-at-macr
 https://in.linkedin.com/jobs/view/ai-agent-development-internship-in-gurgaon-at-experiences-digital-4507548161
 https://in.linkedin.com/jobs/view/ai-automation-intern-at-businessgarh%C2%AE-one-stop-platform-for-startups-entrepreneurs-4505761026
 https://in.linkedin.com/jobs/view/ai-cloud-engineering-intern-at-syplat-labs-private-limited-4505732941
+https://in.linkedin.com/jobs/view/ai-content-creation-crm-intern-at-shree-sai-t-a-weavinghands-rugs-pvt-ltd-4506768822
 https://in.linkedin.com/jobs/view/ai-content-editor-intern-at-primebook-4506721337
 https://in.linkedin.com/jobs/view/ai-design-video-creator-intern-at-digital-friend-4505738537
 https://in.linkedin.com/jobs/view/ai-employability-and-research-intern-at-connectfor-4506742605
 https://in.linkedin.com/jobs/view/ai-engineer-intern-at-forman-technology-4505560763
 https://in.linkedin.com/jobs/view/ai-intern-at-india-s-future-investors-money-entertainment-reality-show-4506590748
 https://in.linkedin.com/jobs/view/ai-machine-learning-intern-at-sunsystechsol-pvt-ltd-4505756503
+https://in.linkedin.com/jobs/view/ai-marketing-intern-at-vinkap-marketing-4506777504
 https://in.linkedin.com/jobs/view/ai-ml-for-space-applications-%E2%80%93-research-internship-2027-at-macroedtech%E2%84%A2-4505014827
 https://in.linkedin.com/jobs/view/ai-ml-python-internship-in-navi-mumbai-at-bizlem-private-limited-4507318562
 https://in.linkedin.com/jobs/view/ai-prompt-engineering-intern-generative-ai-prompt-design-ai-tools-at-college-kaksha-4505514854
@@ -79,6 +82,7 @@ https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4505
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-thinknovaa-4505537680
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-unpaid-at-reedmesh-technologies-4505883188
 https://in.linkedin.com/jobs/view/full-stack-developer-internship-at-bharat-academix-4505095204
+https://in.linkedin.com/jobs/view/full-stack-development-intern-at-fireblaze-ai-school-4506770686
 https://in.linkedin.com/jobs/view/full-stack-development-internship-in-mumbai-at-quick-alert-ai-4507544303
 https://in.linkedin.com/jobs/view/full-stack-engineering-intern-at-future-interns-4505751511
 https://in.linkedin.com/jobs/view/full-stack-web-developer-intern-at-dexterz-technology-4505532010
@@ -141,10 +145,12 @@ quantemio::quantitative research intern financial engineering research intern ai
 quick alert ai::full stack development internship in mumbai
 reedmesh technologies::full stack developer intern (unpaid)
 shizi • ai crm::shizi ai crm hiring business development executive (bde) intern: strictly lucknow office only (no wfh, no relocation)
+shree sai t/a weavinghands rugs pvt ltd::ai content creation & crm intern
 sunsystechsol pvt. ltd.::ai/ machine learning intern
 sunsystechsol pvt. ltd.::full stack developer intern
 syplat labs private limited::ai & cloud engineering intern
 talent to opportunity::data analyst intern
 talent to opportunity::frontend development intern
 talent to opportunity::fullstack web development intern
+vinkap marketing::ai marketing intern
 voy::data analyst intern
