@@ -63,6 +63,7 @@ https://in.linkedin.com/jobs/view/data-analyst-intern-python-data-visualization-
 https://in.linkedin.com/jobs/view/data-analyst-intern-python-sql-data-visualization-at-college-kaksha-4505548833
 https://in.linkedin.com/jobs/view/data-analyst-trainee-at-medtoureasy-abu-dhabi-4505726462
 https://in.linkedin.com/jobs/view/data-analyst-trainee-at-medtoureasy-bengaluru-4505738596
+https://in.linkedin.com/jobs/view/data-analytics-intern-at-sunsystechsol-pvt-ltd-4506032069
 https://in.linkedin.com/jobs/view/data-analytics-trainee-at-medtoureasy-hyderabad-4505732813
 https://in.linkedin.com/jobs/view/data-science-intern-at-jobs4panindia-4505520479
 https://in.linkedin.com/jobs/view/data-science-intern-at-jobs4panindia-4505545387
@@ -160,6 +161,7 @@ rubrik::software engineer (cpd) - winter intern
 shizi • ai crm::shizi ai crm hiring business development executive (bde) intern: strictly lucknow office only (no wfh, no relocation)
 shree sai t/a weavinghands rugs pvt ltd::ai content creation & crm intern
 sunsystechsol pvt. ltd.::ai/ machine learning intern
+sunsystechsol pvt. ltd.::data analytics intern
 sunsystechsol pvt. ltd.::full stack developer intern
 sunsystechsol pvt. ltd.::prompt engineering intern
 syplat labs private limited::ai & cloud engineering intern
