@@ -31,6 +31,7 @@ https://in.linkedin.com/jobs/view/ai-agent-development-internship-in-gurgaon-at-
 https://in.linkedin.com/jobs/view/ai-automation-intern-at-businessgarh%C2%AE-one-stop-platform-for-startups-entrepreneurs-4505761026
 https://in.linkedin.com/jobs/view/ai-cloud-engineering-intern-at-syplat-labs-private-limited-4505732941
 https://in.linkedin.com/jobs/view/ai-content-creation-crm-intern-at-shree-sai-t-a-weavinghands-rugs-pvt-ltd-4506768822
+https://in.linkedin.com/jobs/view/ai-content-creator-video-editing-social-media-intern-at-rover-4507131797
 https://in.linkedin.com/jobs/view/ai-content-editor-intern-at-primebook-4506721337
 https://in.linkedin.com/jobs/view/ai-design-video-creator-intern-at-digital-friend-4505738537
 https://in.linkedin.com/jobs/view/ai-employability-and-research-intern-at-connectfor-4506742605
@@ -158,6 +159,7 @@ profilent::artificial intelligence intern
 quantemio::quantitative research intern financial engineering research intern ai/ml research intern quantitative developer (python/c++) low-latency c++ & systems developer fpga & hardware research intern
 quick alert ai::full stack development internship in mumbai
 reedmesh technologies::full stack developer intern (unpaid)
+rover::ai content creator, video editing & social media intern
 rubrik::software engineer (cpd) - winter intern
 shizi • ai crm::shizi ai crm hiring business development executive (bde) intern: strictly lucknow office only (no wfh, no relocation)
 shree sai t/a weavinghands rugs pvt ltd::ai content creation & crm intern
