@@ -42,6 +42,7 @@ https://in.linkedin.com/jobs/view/ai-ml-for-space-applications-%E2%80%93-researc
 https://in.linkedin.com/jobs/view/ai-ml-python-internship-in-navi-mumbai-at-bizlem-private-limited-4507318562
 https://in.linkedin.com/jobs/view/ai-prompt-engineering-intern-generative-ai-prompt-design-ai-tools-at-college-kaksha-4505514854
 https://in.linkedin.com/jobs/view/ai-prompt-engineering-intern-generative-ai-prompt-design-ai-tools-at-college-kaksha-4505550704
+https://in.linkedin.com/jobs/view/ai-soc-analyst-intern-at-tracelay-4507138009
 https://in.linkedin.com/jobs/view/artificial-intelligence-ai-intern-at-fully-promoted-india-4505552310
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-fastesthr-4506703421
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-jobs4panindia-4505531143
@@ -168,5 +169,6 @@ syplat labs private limited::ai & cloud engineering intern
 talent to opportunity::data analyst intern
 talent to opportunity::frontend development intern
 talent to opportunity::fullstack web development intern
+tracelay::ai soc analyst intern
 vinkap marketing::ai marketing intern
 voy::data analyst intern
