@@ -23,6 +23,7 @@ future interns::full stack engineering intern
 future interns::generative ai intern
 future interns::machine learning intern
 future interns::prompt engineering intern
+geopathos::backend developer intern (unpaid) – internship application
 global consulting gc.::data analyst intern / associate - walkin interview
 google::software engineering phd intern, summer 2027
 greendzine technologies pvt. ltd.::robotics & ai (internship)
@@ -57,6 +58,7 @@ https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-profilent-45
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-thinknovaa-pvt-ltd-4505523470
 https://in.linkedin.com/jobs/view/artificial-intelligence-intern-at-thinknovaa-pvt-ltd-4505552190
 https://in.linkedin.com/jobs/view/backend-developer-intern-at-thinknovaa-pvt-ltd-4505508983
+https://in.linkedin.com/jobs/view/backend-developer-intern-unpaid-%E2%80%93-internship-application-at-geopathos-4503180252
 https://in.linkedin.com/jobs/view/data-analyst-intern-associate-walkin-interview-at-global-consulting-gc-4505793152
 https://in.linkedin.com/jobs/view/data-analyst-intern-at-dexterz-technology-4505524363
 https://in.linkedin.com/jobs/view/data-analyst-intern-at-dexterz-technology-4505846289
@@ -86,6 +88,7 @@ https://in.linkedin.com/jobs/view/frontend-developer-intern-at-biznexxa-45065753
 https://in.linkedin.com/jobs/view/frontend-developer-intern-at-dexterz-technology-4506709889
 https://in.linkedin.com/jobs/view/frontend-development-intern-at-agzus-technology-solutions-4505755412
 https://in.linkedin.com/jobs/view/frontend-development-intern-at-talent-to-opportunity-4507564096
+https://in.linkedin.com/jobs/view/frontend-development-trainee-intern-at-ksons-technology-4506041728
 https://in.linkedin.com/jobs/view/full-stack-ai-developer-intern-at-bildx-ai-4506655273
 https://in.linkedin.com/jobs/view/full-stack-developer-ai-engineering-intern-at-i-am-tara-by-zaskit-4505757756
 https://in.linkedin.com/jobs/view/full-stack-developer-intern-at-sunsystechsol-pvt-ltd-4505739013
@@ -135,6 +138,7 @@ https://in.linkedin.com/jobs/view/software-engineer-intern-at-ai-startup-impact-
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-bluebex-4505050499
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-khichad-technologies-4506516594
 https://in.linkedin.com/jobs/view/software-engineer-intern-at-prakram-4506750448
+https://in.linkedin.com/jobs/view/software-engineer-intern-at-sunsystechsol-pvt-ltd-4506051284
 https://in.linkedin.com/jobs/view/software-engineering-intern-ai-full-stack-%E2%80%93-remote-at-kovaan-4504753445
 https://in.linkedin.com/jobs/view/software-engineering-phd-intern-summer-2027-at-google-4462934581
 https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649
@@ -148,6 +152,7 @@ jobsphere::junior data scientist
 kaushalsaathi::prompt engineering intern
 khichad technologies::software engineer intern
 krunalkumar shah::python cybersecurity intern
+ksons technology::frontend development trainee / intern
 macroedtech™::agentic ai research & development intern
 macroedtech™::ai/ml for space applications – research internship 2027
 macroedtech™::machine learning engineer intern – healthcare
@@ -179,6 +184,7 @@ sunsystechsol pvt. ltd.::ai/ machine learning intern
 sunsystechsol pvt. ltd.::data analytics intern
 sunsystechsol pvt. ltd.::full stack developer intern
 sunsystechsol pvt. ltd.::prompt engineering intern
+sunsystechsol pvt. ltd.::software engineer intern
 syplat labs private limited::ai & cloud engineering intern
 talent to opportunity::data analyst intern
 talent to opportunity::frontend development intern
