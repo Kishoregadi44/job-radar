@@ -101,6 +101,7 @@ https://in.linkedin.com/jobs/view/intern-full-stack-development-at-brick-bolt-45
 https://in.linkedin.com/jobs/view/intern-software-developer-at-philips-4506725283
 https://in.linkedin.com/jobs/view/intern-software-engineering-at-aci-worldwide-4506565365
 https://in.linkedin.com/jobs/view/java-software-engineer-intern-graduates-only-at-ideactra-4505556912
+https://in.linkedin.com/jobs/view/junior-ai-native-software-engineer-at-mufin-green-finance-4507156037
 https://in.linkedin.com/jobs/view/machine-learning-engineer-intern-%E2%80%93-healthcare-at-macroedtech%E2%84%A2-4505736257
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-future-interns-4506001553
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505520499
@@ -146,6 +147,7 @@ medtoureasy abu dhabi::data analyst trainee
 medtoureasy bengaluru::data analyst trainee
 medtoureasy hyderabad::data analytics trainee
 merit & match::python developer intern
+mufin green finance::junior ai native software engineer
 mycpe one::artificial intelligence intern
 oaa robotics::robotics software intern (ros 2 / python)
 philips::intern - software developer
