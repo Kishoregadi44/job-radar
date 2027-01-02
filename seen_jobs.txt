@@ -102,6 +102,7 @@ https://in.linkedin.com/jobs/view/intern-software-developer-at-philips-450672528
 https://in.linkedin.com/jobs/view/intern-software-engineering-at-aci-worldwide-4506565365
 https://in.linkedin.com/jobs/view/java-software-engineer-intern-graduates-only-at-ideactra-4505556912
 https://in.linkedin.com/jobs/view/junior-ai-native-software-engineer-at-mufin-green-finance-4507156037
+https://in.linkedin.com/jobs/view/junior-data-scientist-at-jobsphere-4507138758
 https://in.linkedin.com/jobs/view/machine-learning-engineer-intern-%E2%80%93-healthcare-at-macroedtech%E2%84%A2-4505736257
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-future-interns-4506001553
 https://in.linkedin.com/jobs/view/machine-learning-intern-at-thinknovaa-pvt-ltd-4505520499
@@ -136,6 +137,7 @@ india's future investors - money entertainment reality show::ai intern
 india's future investors - money entertainment reality show::software developer internship
 indiekidz gmbh::unpaid internship- ai-stable diffusion & generative ai image generation
 internshala::software development engineering (app) internship in gurgaon
+jobsphere::junior data scientist
 kaushalsaathi::prompt engineering intern
 khichad technologies::software engineer intern
 krunalkumar shah::python cybersecurity intern
